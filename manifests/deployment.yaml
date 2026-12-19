@@ -17,7 +17,7 @@ spec:
       containers:
       - name: simplewebhook
         # Digest-pinned; Renovate keeps this current as :main moves.
-        image: ghcr.io/kengou/simplewebhook:main@sha256:5b65088c51d97cb7dccb6b4c8260920ef9882a108c7c1dd961492c10fb71f48c
+        image: ghcr.io/kengou/simplewebhook:main@sha256:451ead816d254ef636f061a89d9a0fa9dfb4b992d90effe0baf0708ceae9b8f5
         ports:
         - containerPort: 8080
         # env:
